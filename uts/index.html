@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Salsa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================= -->
+  <!-- HEADER -->
+  <!-- ============================= -->
+  <header>
+    <img src="foto.jpg" alt="Foto Profil" class="foto">
+    <div class="info">
+      <h1>Salsabila</h1>
+      <h2>Curriculum Vitae</h2>
+      <p>📞 0857-5949-7736 | ✉️ salsabila@gmail.com</p>
+    </div>
+  </header>
+
+  <!-- Tombol Menu untuk HP -->
+  <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+
+  <!-- ============================= -->
+  <!-- MAIN CONTENT -->
+  <!-- ============================= -->
+  <main>
+
+    <!-- NAVIGASI -->
+    <nav class="terminator-nav" id="nav">
+      <ul>
+        <li><a href="#" onclick="showSection('beranda')">Beranda</a></li>
+        <li><a href="#" onclick="showSection('biodata')">Biodata</a></li>
+        <li><a href="#" onclick="showSection('pendidikan')">Pendidikan</a></li>
+        <li><a href="#" onclick="showSection('pengalaman')">Pengalaman</a></li>
+        <li><a href="#" onclick="showSection('kemampuan')">Kemampuan</a></li>
+      </ul>
+    </nav>
+
+    <!-- BERANDA -->
+    <section id="beranda" class="active">
+      <h3>Selamat Datang di Profil Saya 👋</h3>
+      <p>
+        Hai! Saya <strong>Salsabila</strong>, seseorang yang penuh semangat untuk terus belajar dan berkembang.
+        Website ini merupakan <em>Curriculum Vitae digital</em> saya yang dirancang untuk menampilkan
+        pengalaman, kemampuan, dan kepribadian saya dengan cara yang menarik dan profesional.
+      </p>
+
+      <p>
+        Yuk, jelajahi menu di sebelah untuk mengenal saya lebih dekat — mulai dari riwayat pendidikan,
+        pengalaman kerja, hingga hobi dan keahlian yang saya miliki 🌷
+      </p>
+    </section>
+
+    <!-- BIODATA -->
+    <section id="biodata">
+      <h3>Biodata</h3>
+      <p><strong>Nama Lengkap:</strong> Salsabila</p>
+      <p><strong>Tempat, Tanggal Lahir:</strong> Tangerang, 26 Juli 2006</p>
+      <p><strong>Alamat:</strong> Jl. Bakti Karya</p>
+      <p><strong>Nomor Telepon:</strong> 0857-5949-7736</p>
+      <p><strong>Email:</strong> salsabila@gmail.com</p>
+      <p><strong>Jenis Kelamin:</strong> Perempuan</p>
+      <p><strong>Agama:</strong> Islam</p>
+      <p><strong>Kewarganegaraan:</strong> Indonesia</p>
+      <p><strong>Status:</strong> Pelajar / Mahasiswi</p>
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section id="pendidikan">
+      <h3>Pendidikan</h3>
+      <ul>
+        <li><strong>SMAN 10 Tangerang Selatan</strong> — Ilmu Pengetahuan Sosial</li>
+        <li><strong>SMPN 13 Tangerang Selatan</strong> — Lulus dengan nilai memuaskan</li>
+      </ul>
+    </section>
+
+    <!-- PENGALAMAN -->
+    <section id="pengalaman">
+      <h3>Pengalaman</h3>
+      <p>
+        Saya memiliki pengalaman dalam bidang pelayanan dan administrasi, seperti membantu proses dokumentasi,
+        pelayanan pelanggan, serta pengelolaan data secara teratur dan efisien.
+      </p>
+      <p>
+        Selain itu, saya juga pernah berpartisipasi dalam kegiatan organisasi sekolah yang melatih kemampuan komunikasi,
+        kepemimpinan, dan kerja tim.
+      </p>
+    </section>
+
+    <!-- KEMAMPUAN -->
+    <section id="kemampuan">
+      <h3>Kemampuan</h3>
+      <ul>
+        <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+        <li>Desain Canva & Editing Foto</li>
+        <li>HTML, CSS, dan dasar JavaScript</li>
+        <li>Komunikasi & Manajemen Waktu</li>
+      </ul>
+    </section>
+
+    <!-- ASIDE (HOBI) -->
+    <aside class="terminator-aside">
+      <h3>Hobi</h3>
+      <p>📸 Fotografi</p>
+      <p>🏸 Bulutangkis</p>
+      <p>💻 Pemrograman</p>
+      <p>📚 Membaca Buku</p>
+    </aside>
+
+  </main>
+
+  <!-- ============================= -->
+  <!-- FOOTER -->
+  <!-- ============================= -->
+  <footer class="modern-footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <p><strong>Ikuti Saya</strong></p>
+        <p>Instagram: @salsabila</p>
+        <p>Email: salsabila@gmail.com</p>
+      </div>
+
+      <div class="footer-center">
+        <p>© 2025 Salsabila</p>
+        <p>All Rights Reserved</p>
+      </div>
+
+      <div class="footer-right">
+        <p><strong>CV Salsabila</strong></p>
+        <p>Profil Digital untuk Masa Depan yang Lebih Cerah</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================= -->
+  <!-- SCRIPT -->
+  <!-- ============================= -->
+  <script>
+    // Menampilkan section yang dipilih
+    function showSection(id) {
+      const sections = document.querySelectorAll("section");
+      sections.forEach(sec => sec.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+    }
+
+    // Untuk tombol menu di HP
+    function toggleMenu() {
+      const nav = document.getElementById("nav");
+      nav.classList.toggle("active");
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,400 @@
+/* ========================================
+   RESET & DASAR
+======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #fdf6ff; /* putih keunguan lembut */
+  color: #333;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+header {
+  background-color: #ffb6d9; /* pink lembut */
+  border-bottom: 3px solid #ff69b4;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 0 10px rgba(255, 182, 219, 0.5);
+  border-radius: 0 0 25px 25px;
+}
+
+.foto {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid #89c4ff; /* biru lembut */
+  object-fit: cover;
+}
+
+.info h1 {
+  color: #ff69b4;
+  font-size: 1.6rem;
+}
+
+.info h2 {
+  font-size: 1.1rem;
+  color: #0077cc;
+}
+
+.info p {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+/* ========================================
+   BURGER MENU (HP)
+======================================== */
+.menu-toggle {
+  display: none;
+  background: #fff;
+  color: #ff69b4;
+  border: 2px solid #ff69b4;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  width: 100%;
+  text-align: right;
+}
+
+/* ========================================
+   MAIN
+======================================== */
+main {
+  display: flex;
+  flex-wrap: nowrap;
+  min-height: 70vh;
+  gap: 15px;
+  padding: 15px;
+}
+
+/* ========================================
+   NAVIGASI
+======================================== */
+.terminator-nav {
+  flex: 0 0 20%;
+  background-color: #eaf3ff; /* biru muda */
+  border-right: 2px solid #89c4ff;
+  border-radius: 15px;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.terminator-nav:hover {
+  box-shadow: 0 0 10px rgba(137, 196, 255, 0.5);
+}
+
+.terminator-nav ul {
+  list-style: none;
+}
+
+.terminator-nav li {
+  margin-bottom: 10px;
+}
+
+.terminator-nav a {
+  display: block;
+  text-decoration: none;
+  color: #0077cc;
+  font-weight: 600;
+  padding: 10px;
+  border-left: 3px solid transparent;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.terminator-nav a:hover {
+  color: #ff69b4;
+  border-left: 3px solid #ff69b4;
+  background-color: #fce4f8;
+}
+
+/* ========================================
+   SECTION (KONTEN UTAMA)
+======================================== */
+section {
+  flex: 1 1 60%;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  border: 2px solid #89c4ff;
+  display: none;
+  box-shadow: 0 0 10px rgba(137, 196, 255, 0.3);
+}
+
+section.active {
+  display: block;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+section h3 {
+  color: #ff69b4;
+  margin-bottom: 10px;
+}
+
+p, li {
+  line-height: 1.6;
+  color: #333;
+}
+
+/* ========================================
+   ASIDE (HOBI)
+======================================== */
+.terminator-aside {
+  flex: 0 0 20%;
+  background-color: #ffe6f2; /* pink muda */
+  padding: 20px;
+  border-left: 2px solid #ff69b4;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.terminator-aside:hover {
+  box-shadow: 0 0 10px rgba(255, 182, 219, 0.5);
+}
+
+.terminator-aside h3 {
+  color: #0077cc;
+  margin-bottom: 10px;
+}
+
+/* ========================================
+   FOOTER (WARNA BIRU)
+======================================== */
+.modern-footer {
+  width: 100%;
+  background-color: #89c4ff; /* biru lembut */
+  border-top: 2px solid #ff69b4; /* garis pink */
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 25px 30px;
+  border-radius: 25px 25px 0 0;
+  box-shadow: 0 -2px 10px rgba(137, 196, 255, 0.5);
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.footer-left p {
+  margin: 3px 0;
+  color: #fff;
+}
+
+.footer-center {
+  text-align: center;
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-center p {
+  margin: 5px 0;
+  color: #f0f8ff;
+}
+
+.footer-right {
+  text-align: right;
+  min-width: 200px;
+}
+
+.footer-right p {
+  margin: 3px 0;
+  color: #fff;
+}
+
+/* ========================================
+   RESPONSIVE: HP (max 600px)
+======================================== */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  main {
+    flex-direction: column;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+  }
+
+  nav.active {
+    display: block;
+  }
+
+  .terminator-nav,
+  section,
+  .terminator-aside {
+    flex: 1 1 100%;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+  }
+
+  section {
+    border-top: 2px solid #ff69b4;
+    border-bottom: 2px solid #89c4ff;
+  }
+
+  /* Footer rapi di tengah untuk HP */
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .footer-left,
+  .footer-center,
+  .footer-right {
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer-left p,
+  .footer-center p,
+  .footer-right p {
+    margin: 3px 0;
+    color: #fff;
+  }
+
+  .footer-center p:first-child {
+    font-weight: 600;
+  }
+
+  .modern-footer {
+    padding: 20px 15px;
+    font-size: 0.85rem;
+  }
+}
+
+/* ========================================
+   TABLET PORTRAIT (601px - 900px)
+======================================== */
+@media (min-width: 601px) and (max-width: 900px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+
+  main {
+    flex-direction: column;
+    width: 90%;
+    margin: 0 auto;
+    gap: 15px;
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    background: #eaf3ff;
+    border-block: 2px solid #89c4ff;
+    padding: 10px;
+    border-radius: 10px;
+  }
+
+  nav a {
+    background: #fff;
+    color: #0077cc;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: 2px solid #89c4ff;
+    white-space: nowrap;
+    transition: 0.3s;
+  }
+
+  nav a:hover,
+  nav a.active {
+    background: #0077cc;
+    color: #fff;
+  }
+
+  section,
+  aside {
+    width: 100%;
+    border: 2px solid #89c4ff;
+    border-radius: 10px;
+    padding: 20px;
+  }
+
+  footer {
+    font-size: 0.9rem;
+    text-align: center;
+  }
+}
+
+/* ========================================
+   TABLET LANDSCAPE (901px - 1200px)
+   Hobi full lebar di bawah konten utama
+======================================== */
+@media (min-width: 901px) and (max-width: 1200px) {
+  .menu-toggle {
+    display: none;
+  }
+
+  main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 95%;
+    margin: 0 auto;
+  }
+
+  nav {
+    width: 25%;
+    padding: 18px;
+  }
+
+  section {
+    width: 75%;
+    padding: 20px;
+  }
+
+  /* 💪 Pastikan ini menimpa style sebelumnya */
+  .terminator-aside {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    order: 3;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 15px;
+    border: 2px solid #ff69b4;
+    background-color: #ffe6f2;
+    box-shadow: 0 0 10px rgba(255, 182, 219, 0.4);
+  }
+
+  footer {
+    font-size: 14px;
+    padding: 15px;
+  }
+}
+
+
+/* ========================================
+   ANIMASI
+======================================== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
